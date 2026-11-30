@@ -3,6 +3,9 @@
 </picture>
 
 <br>
+<br>
+<br>
+<br>
 Estudante Técnico em Desenvolvimento de Sistemas pelo ***Senai*** focado no ***Desenvolvimento em Java.***
 
 Me sinto atraído pelo mundo e devido por ser uma pessoa curiosa, gosto de entender como as coisas funcionam e transformar os problemas reais em soluções geniais.

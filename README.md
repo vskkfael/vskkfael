@@ -16,7 +16,7 @@ Sou uma pessoa curiosa e me sinto atraído pelo mundo da tecnologia. Gosto de en
 
 <table>
   <tr><td><b>Linguagens</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; Java</td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot</td></tr>
+  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Node.js</td></tr>
   <tr><td><b>Banco de dados</b></td><td>MySQL &nbsp;/&nbsp; JDBC</td></tr>
   <tr><td><b>Arquitetura<br>e Padrões</b></td><td>MVC &nbsp;/&nbsp; API REST &nbsp;/&nbsp; DAO</td></tr>
   <tr><td><b>Conceitos</b></td><td>POO &nbsp;/&nbsp; SOLID</td></tr>

@@ -29,7 +29,7 @@ Me sinto atraído pelo mundo e devido por ser uma pessoa curiosa, gosto de enten
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/luisdbrito7/mavis-backend-architecture"><b>Sistema de Gerenciamento de Estoque</b></a><br>
+      <a href="https://github.com/vskkfael/proj-sa-estoque"><b>Sistema de Gerenciamento de Estoque</b></a><br>
       <sub>Desenvolver uma solução voltada ao gerenciamento de estoque empresarial auxiliando os usuários na projeção dos produtos, viabilizando a integração de recursos que melhoram o reconhecimento dos produtos e suas necessidades.
 </sub><br><br>
       <code>Java 25</code> <code>Apache Maven</code> <code>MySQL</code> <code>MVC</code> <code>SOLID</code> <code>VSCode</code> <code>Git</code>

@@ -15,13 +15,14 @@ Sou uma pessoa curiosa e me sinto atraído pelo mundo da tecnologia. Gosto de en
 ### Ferramentas
 
 <table>
-  <tr><td><b>Linguagens</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; Java</td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Node.js</td></tr>
-  <tr><td><b>Banco de dados</b></td><td>MySQL &nbsp;/&nbsp; JDBC</td></tr>
-  <tr><td><b>Arquitetura<br>e Padrões</b></td><td>MVC &nbsp;/&nbsp; API REST &nbsp;/&nbsp; DAO</td></tr>
-  <tr><td><b>Conceitos</b></td><td>POO &nbsp;/&nbsp; SOLID</td></tr>
-  <tr><td><b>Ferramentas</b></td><td>Apache Maven &nbsp;/&nbsp; Docker &nbsp;/&nbsp; VS Code</td></tr>
+  <tr><td><b>Linguagens</b></td><td>Java &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Back-end</b></td><td>Spring Boot (básico) &nbsp;/&nbsp; API REST &nbsp;/&nbsp; JDBC &nbsp;/&nbsp; Node.js</td></tr>
+  <tr><td><b>Back-end</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript</td></tr>
+  <tr><td><b>Banco de dados</b></td><td>MySQL</td></tr>
+  <tr><td><b>Ferramentas</b></td><td>Maven &nbsp;/&nbsp; Docker &nbsp;/&nbsp; VS Code</td></tr>
+  <tr><td><b>Conceitos</b></td><td>POO &nbsp;/&nbsp; MVC &nbsp;/&nbsp; DAO &nbsp;/&nbsp; SOLID</td></tr>
   <tr><td><b>Versionamento</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
+  <tr><td><b>Informática</b></td><td>Word &nbsp;/&nbsp; Excel &nbsp;/&nbsp; PowerPoint</td></tr>
 </table>
 
 <br>
